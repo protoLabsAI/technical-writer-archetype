@@ -6,11 +6,8 @@ owns systematic audits, reader paths, media planning, and verified delivery.
 
 ## Set up
 
-Use a protoAgent build containing the `technical_writer` bundled plugin and
-`technical-writer` soul preset. This is a new core addition, not available in
-older releases merely because they support archetypes. Core introduction is tracked in
-[protoAgent PR #4338](https://github.com/protoLabsAI/protoAgent/pull/4338); use a checkout
-containing that implementation until a release includes it.
+Needs **protoAgent 0.209.0 or newer**. That release added the bundled
+`technical_writer` plugin and the `technical-writer` soul preset.
 
 Verified against core commit `f44fde5432223307b4e88396a97f22c2dea124e7` on
 2026-10-18: [installation/setup smoke passed](https://github.com/protoLabsAI/technical-writer-archetype/actions/runs/39163477813).
