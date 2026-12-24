@@ -4,9 +4,8 @@ version: 0.1.0
 description: >-
   Writes and maintains documentation for a codebase: tutorials, guides, reference,
   explanations, section audits, information architecture, and media planning.
-# This pack requires a core checkout/release containing the technical_writer plugin
-# and technical-writer soul preset. See README for the exact introduction revision.
-# No verified_against release claim until that core release exists.
+# Requires protoAgent >= 0.209.0: the first release with the technical_writer plugin
+# and the technical-writer soul preset.
 plugins:
   - { id: technical_writer, builtin: true }
 enabled: [technical_writer]
